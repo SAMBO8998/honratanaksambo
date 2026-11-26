@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="km" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hon Ratanaksambo - Junior Web Developer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body class="bg-indigo-900 text-slate-100 font-sans antialiased selection:bg-cyan-500 selection:text-slate-950">
+
+  <!-- NAV -->
+  <nav class="sticky top-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-white-800/80 px-6 py-4">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="#home" class="text-xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">Hon Ratanaksambo</a>
+      
+      <ul class="hidden md:flex space-x-8 font-medium text-slate-300">
+        <li><a href="#home" class="hover:text-cyan-400 transition-colors py-1 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-cyan-400 hover:after:w-full after:transition-all">Home</a></li>
+        <li><a href="#skills" class="hover:text-cyan-400 transition-colors py-1 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-cyan-400 hover:after:w-full after:transition-all">Skills</a></li>
+        <li><a href="#project" class="hover:text-cyan-400 transition-colors py-1 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-cyan-400 hover:after:w-full after:transition-all">Project</a></li>
+        <li><a href="#education" class="hover:text-cyan-400 transition-colors py-1 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-cyan-400 hover:after:w-full after:transition-all">Education</a></li>
+      </ul>
+
+      <a href="#contact" class="hidden md:inline-block px-4 py-2 text-sm font-semibold text-slate-950 bg-cyan-500 hover:bg-cyan-300 rounded-lg shadow-md shadow-cyan-500/20 transition-all hover:-translate-y-0.5">Contact</a>
+      <button id="menu-btn" class="md:hidden text-slate-300 hover:text-white" aria-label="Toggle Menu"><i id="menu-icon" class="fa-solid fa-bars text-xl"></i></button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden pt-4 pb-2 border-t border-slate-800/80 mt-3">
+      <ul class="flex flex-col space-y-3 text-sm font-medium text-slate-300">
+        <li><a href="#home" class="mobile-nav-link block px-2 py-1 hover:text-cyan-400">Home</a></li>
+        <li><a href="#skills" class="mobile-nav-link block px-2 py-1 hover:text-cyan-400">Skills</a></li>
+        <li><a href="#project" class="mobile-nav-link block px-2 py-1 hover:text-cyan-400">Project</a></li>
+        <li><a href="#education" class="mobile-nav-link block px-2 py-1 hover:text-cyan-400">Education</a></li>
+        <li class="pt-2"><a href="#contact" class="mobile-nav-link block text-center px-4 py-2 text-sm font-semibold text-slate-950 bg-cyan-400 rounded-lg">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="relative min-h-[calc(100vh-80px)] flex items-center justify-center overflow-hidden py-16 px-6 lg:px-12 border-b border-slate-900">
+    <div class="absolute top-1/4 -left-20 w-72 h-72 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-10 right-10 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto w-full flex flex-col-reverse lg:flex-row items-center justify-between gap-12 lg:gap-16 relative z-10">
+      <div class="flex-1 text-center lg:text-left space-y-6">
+    
+        <h1 class="text-3xl text-white font-['Koulen']">សូមស្វាគមន៍មកកាន់ <span class="font-sans font-bold">PORTFOLIO</span> របស់ខ្ញុំ<br class="hidden sm:inline" />
+          
+        </h1>
+        <h1 class="text-2xl text-white font-['Koulen']">ខ្ញុំបាទឈ្មោះ ហ៊ន​ រតនៈសម្បូរណ៍</h1>
+        <p class="text-base sm:text-lg text-slate-300 max-w-lg mx-auto lg:mx-0">I'm a third-year Software Development student at Norton University. I love building responsive, intuitive websites and enjoy learning new technologies.</p>
+
+        <div class="pt-4 flex flex-wrap sm:flex-row items-center justify-center lg:justify-start gap-4">
+          <a href="./Hon_Ratanaksambo_CV.pdf" target="_blank" class="px-3 py-3 text-sm font-semibold bg-blue-500 rounded-xl shadow-lg"><i class="fa-solid fa-eye mr-2"></i>VIEW CV<i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+          <a href="#project" class="px-3 py-3 text-sm font-semibold bg-blue-500 rounded-xl shadow-lg"><i class="fa-solid fa-eye mr-2"></i>VIEW Projects<i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+
+          <!-- <div class="flex items-center gap-4">
+            <a href="https://www.facebook.com/share/19BhJ2kFvD/?mibextid=wwXIfr" target="_blank" aria-label="Facebook" class="w-10 h-10 rounded-lg bg-slate-900 border border-slate-100 flex items-center justify-center text-slate-400 hover:text-cyan-400 hover:border-cyan-500/40 hover:bg-slate-800/50 transition-all"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://t.me/Hon_Ratanaksambo" target="_blank" aria-label="Telegram" class="w-10 h-10 rounded-lg bg-slate-900 border border-slate-100 flex items-center justify-center text-slate-400 hover:text-cyan-400 hover:border-cyan-500/40 hover:bg-slate-800/50 transition-all"><i class="fa-brands fa-telegram"></i></a>
+          </div> -->
+        </div>
+      </div>
+
+      <div class="flex-1 flex justify-center items-center">
+        <div class="relative group">
+          <div class="absolute bg-gradient-to-r from-cyan-500 to-blue-600 rounded-3xl blur-md opacity-40 group-hover:opacity-75 transition duration-300"></div>
+          <div class="relative w-[256px] h-[256px] sm:w-[320px] sm:h-[320px] lg:w-[384px] lg:h-[384px] rounded-3xl overflow-hidden border-2 border-slate-700 bg-slate-900 shadow-2xl">
+            <img src="./img/image_2026-08-27_09-23-06.png" alt="Hon Ratanaksambo" class="w-full h-full object-cover object-top transition-transform duration-500" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- SKILLS -->
+  <section id="skills" class="py-20 px-6 max-w-7xl mx-auto border-b border-slate-900 text-center">
+    <h2 class="text-3xl font-bold text-white">Technical Skills</h2>
+    <p class="text-slate-400 mt-2 mb-8">Technologies and tools I use to bring ideas to life.</p>
+    <div class="mb-8 flex justify-center">
+      <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 font-semibold text-sm uppercase tracking-wider">
+        <i class="fa-solid fa-code"></i> Web Frontend
+      </span>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="p-6 rounded-xl bg-slate-900 border border-slate-800/80 hover:border-cyan-500/30 transition-all flex flex-col items-center"><i class="fa-brands fa-html5 text-2xl text-orange-500"></i><h3 class="font-semibold text-slate-200">HTML</h3></div>
+      <div class="p-6 rounded-xl bg-slate-900 border border-slate-800/80 hover:border-cyan-500/30 transition-all flex flex-col items-center"><i class="fa-brands fa-css3-alt text-2xl text-blue-500"></i><h3 class="font-semibold text-slate-200">CSS</h3></div>
+      <div class="p-6 rounded-xl bg-slate-900 border border-slate-800/80 hover:border-cyan-500/30 transition-all flex flex-col items-center"><i class="fa-brands fa-js text-2xl text-yellow-400"></i><h3 class="font-semibold text-slate-200">JavaScript</h3></div>
+      <div class="p-6 rounded-xl bg-slate-900 border border-slate-800/80 hover:border-cyan-500/30 transition-all flex flex-col items-center"><i class="fa-solid fa-code text-2xl text-cyan-400"></i><h3 class="font-semibold text-slate-200">Tailwind CSS</h3></div>
+      <div class="p-6 rounded-xl bg-slate-900 border border-slate-800/80 hover:border-cyan-500/30 transition-all flex flex-col items-center"><i class="bi bi-bootstrap-fill text-2xl text-purple-500"></i></i><h3 class="font-semibold text-slate-200">Bootstrap</h3></div>
+      <div class="p-6 rounded-xl bg-slate-900 border border-slate-800/80 hover:border-cyan-500/30 transition-all flex flex-col items-center"><i class="fa-brands fa-react text-2xl" style="color: #61DAFB;"></i><h3 class="font-semibold text-slate-200">React</h3></div>
+
+
+    </div>
+    <!-- <div class="mb-8 flex justify-center mt-4">
+      <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 font-semibold text-sm tracking-wider">
+      Basic network and Programming
+      </span>
+    </div> -->
+    <!-- <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+
+  
+    <div class="p-6 rounded-xl bg-slate-900 border border-slate-800/80 hover:border-cyan-500/30 transition-all flex flex-col items-center">
+    <i class="fa-solid fa-ethernet text-2xl text-cyan-400"></i>
+    <h3 class="font-semibold text-slate-200">Network Cabling</h3>
+    </div>
+
+
+    <div class="p-6 rounded-xl bg-slate-900 border border-slate-800/80 hover:border-cyan-500/30 transition-all flex flex-col items-center">
+    <i class="fa-brands fa-java text-2xl text-orange-500"></i>
+    <h3 class="font-semibold text-slate-200">Basic Java</h3>
+    </div>
+
+    </div> -->
+
+    <div class="mb-8 flex justify-center mt-5">
+    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 font-semibold text-sm tracking-wider">
+    Basic Understanding Backend
+    </span>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="p-6 rounded-xl bg-slate-900 border border-slate-800/80 hover:border-cyan-500/30 transition-all flex flex-col items-center">
+      <i class="fa-brands fa-php text-2xl" style="color: #777BB4;"></i>
+      <h3 class="font-semibold text-slate-200">PHP</h3></div>
+
+      <div class="p-6 rounded-xl bg-slate-900 border border-slate-800/80 hover:border-cyan-500/30 transition-all flex flex-col items-center">
+      <i class="fa-brands fa-laravel text-2xl" style="color: #FF2D20;"></i>
+      <h3 class="font-semibold text-slate-200">Laravel Framework</h3></div>
+
+      <div class="p-6 rounded-xl bg-slate-900 border border-slate-800/80 hover:border-cyan-500/30 transition-all flex flex-col items-center">
+      <i class="fa-solid fa-database text-2xl" style="color: #4479A1;"></i>
+      <h3 class="font-semibold text-slate-200">My SQL</h3></div>
+    </div>
+
+    <!-- //version control -->
+    <div class="mb-8 flex justify-center mt-4">
+      <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 font-semibold text-sm tracking-wider">
+      Tools & Version Control
+      </span>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="p-6 rounded-xl bg-slate-900 border border-slate-800/80 hover:border-cyan-500/30 transition-all flex flex-col items-center">
+      <i class="fa-brands fa-github text-2xl"></i>
+      <h3 class="font-semibold text-slate-200">github</h3></div>
+      
+      <div class="p-6 rounded-xl bg-slate-900 border border-slate-800/80 hover:border-cyan-500/30 transition-all flex flex-col items-center">
+      <i class="fa-solid fa-play fa-rotate-270 text-2xl"></i>
+      <h3 class="font-semibold text-slate-200">Velcel</h3></div>
+
+      <div class="p-6 rounded-xl bg-slate-900 border border-slate-800/80 hover:border-cyan-500/30 transition-all flex flex-col items-center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code Logo" width="30" height="30"/>
+      <h3 class="font-semibold text-slate-200">visual Studio Code</h3></div>
+    </div>
+    
+
+    
+    
+    
+
+  </section>
+  
+
+  <!-- PROJECTS -->
+  <section id="project" class="py-20 px-6 max-w-7xl mx-auto border-b border-slate-900">
+    <div class="text-center max-w-2xl mx-auto mb-4">
+      <h2 class="text-3xl font-bold text-white">Featured Projects</h2>
+      <h2 class="mt-2 text-2xl underline text-center font-bold">Frontend Project</h2>
+    </div>
+    <div class="flex items-center justify-center mb-5">
+    </div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+  <!-- project 1 -->
+  <div class="card flex flex-col bg-slate-900 rounded-2xl">
+    <img class="h-[230px] w-full object-cover rounded-t-2xl" src="./img//Screenshot 2026-11-25 215230.png" alt="">
+    <div class="p-5 flex flex-col gap-4 flex-1">
+      <div>
+        <h3 class="mb-2 text-xl font-bold">Construction Material Depot Website</h3>
+        <p class="">Responsive business website showcasing construction materials, services, and company information.</p>
+      </div>
+      <div class="flex gap-2 flex-wrap text-sm">
+        <span class="tag px-2 py-1 rounded-md bg-slate-500 text-slate-300">HTML</span>
+        <span class="tag px-2 py-1 rounded-md bg-slate-500 text-slate-300">Tailwind</span>
+        <span class="tag px-2 py-1 rounded-md bg-slate-500 text-slate-300">JavaScript</span>
+      </div>
+      <div class="flex items-center justify-center">
+        <a href="https://retmalin.vercel.app/" class="py-1.5 px-3 bg-blue-500 rounded-lg gap-2 inline-flex"><i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>View Project</a>
+      </div>
+    </div>
+  </div>
+  <!-- project 2 -->
+    <div class="card flex flex-col bg-slate-900 rounded-2xl">
+    <img class="h-[230px] w-full object-cover rounded-t-2xl" src="./img/Screenshot 2026-08-28 170958.png" alt="">
+    <div class="p-5 flex flex-col gap-4 flex-1">
+      <div>
+        <h3 class="mb-2 text-xl font-bold">SAMBO-Phone Shop</h3>
+        <p class="">An e-commerce phone shop built with product filtering by brand and a shopping cart system.</p>
+      </div>
+      <div class="flex gap-2 flex-wrap text-sm">
+        <span class="tag px-2 py-1 rounded-md bg-slate-500 text-slate-300">HTML</span>
+        <span class="tag px-2 py-1 rounded-md bg-slate-500 text-slate-300">Bootstrap</span>
+        <span class="tag px-2 py-1 rounded-md bg-slate-500 text-slate-300">JavaScript</span>
+      </div>
+      <div class="flex items-center justify-center">
+        <a href="https://phone-shop-azure.vercel.app/" class="py-1.5 px-3 bg-blue-500 rounded-lg gap-2 inline-flex"><i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>View Project</a>
+      </div>
+    </div>
+  </div>
+
+    <!-- project 3 -->
+    <div class="card flex flex-col bg-slate-900 rounded-2xl">
+    <img class="h-[230px] w-full object-cover rounded-t-2xl" src="./img/Screenshot 2026-08-28 172542.png" alt="">
+    <div class="p-5 flex flex-col gap-4 flex-1">
+      <div>
+        <h3 class="mb-2 text-xl font-bold">Condo</h3>
+        <p class="">Condo and apartments in Phnom Penh with category filtering and pricing details.</p>
+      </div>
+      <div class="flex gap-2 flex-wrap text-sm">
+        <span class="tag px-2 py-1 rounded-md bg-slate-500 text-slate-300">HTML</span>
+        <span class="tag px-2 py-1 rounded-md bg-slate-500 text-slate-300">Bootstrap</span>
+        <span class="tag px-2 py-1 rounded-md bg-slate-500 text-slate-300">JavaScript</span>
+      </div>
+      <div class="flex items-center justify-center">
+        <a href="https://condo-phnom-penh.vercel.app/#" class="py-1.5 px-3 bg-blue-500 rounded-lg gap-2 inline-flex"><i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>View Project</a>
+      </div>
+    </div>
+  </div>
+
+      <!-- project 4 -->
+    <div class="card flex flex-col bg-slate-900 rounded-2xl">
+    <img class="h-[230px] w-full object-cover rounded-t-2xl" src="./img/Screenshot 2026-08-28 173243.png" alt="">
+    <div class="p-5 flex flex-col gap-4 flex-1">
+      <div>
+        <h3 class="mb-2 text-xl font-bold">Shop (Fetch API)</h3>
+        <p class="">An e-commerce storefront powered by FakeStoreAPI,</p>
+      </div>
+      <div class="flex gap-2 flex-wrap text-sm">
+        <span class="tag px-2 py-1 rounded-md bg-slate-500 text-slate-300">HTML</span>
+        <span class="tag px-2 py-1 rounded-md bg-slate-500 text-slate-300">Tailwind</span>
+        <span class="tag px-2 py-1 rounded-md bg-slate-500 text-slate-300">JavaScript</span>
+      </div>
+      <div class="flex items-center justify-center">
+        <a href="https://general-store-five.vercel.app/" class="py-1.5 px-3 bg-blue-500 rounded-lg gap-2 inline-flex"><i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>View Project</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+  <h2 class="mt-2 text-2xl underline text-center font-bold">Backend Project</h2>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+    <div class="card flex flex-col bg-slate-900 rounded-2xl">
+    <img class="h-[230px] w-full object-cover rounded-t-2xl" src="./img/Screenshot 2026-11-26 161553.png" alt="">
+    <div class="p-5 flex flex-col gap-4 flex-1">
+      <div>
+        <h3 class="mb-2 text-xl font-bold">Mini POS System</h3>
+        <p class="">An e-commerce storefront powered by FakeStoreAPI,</p>
+      </div>
+      <div class="flex gap-2 flex-wrap text-sm">
+        <span class="tag px-2 py-1 rounded-md bg-slate-500 text-slate-300">PHP</span>
+        <span class="tag px-2 py-1 rounded-md bg-slate-500 text-slate-300">HTML</span>
+        <span class="tag px-2 py-1 rounded-md bg-slate-500 text-slate-300">Bootstrap</span>
+        <span class="tag px-2 py-1 rounded-md bg-slate-500 text-slate-300">My sql</span>
+      </div>
+      <div class="flex items-center justify-center">
+        <a href="https://github.com/SAMBO8998/mini_pos" class="py-1.5 px-3 bg-blue-500 rounded-lg gap-2 inline-flex"><i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>View Project</a>
+      </div>
+    </div>
+  </div>
+  </div>
+  </section>
+
+  <!-- EDUCATION and Certificate-->
+<section id="education" class="py-20 px-6 max-w-7xl mx-auto border-b border-slate-900">
+  <!-- Grid សម្រាប់ចែកជា ២ ជួរ (ឆ្វេង/ស្ដាំ) មានបន្ទាត់ខណ្ឌកណ្ដាល -->
+  <div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
+    <!-- ===== ផ្នែកខាងឆ្វេង៖ EDUCATION ===== -->
+    <div class="md:pr-10">
+      <h2 class="text-2xl font-bold text-white mb-2 underline">Education</h2>
+      <!-- Education Card -->
+      <div class="p-5 rounded-xl bg-slate-900 flex justify-between items-start">
+        <div>
+          <h3 class="text-lg font-bold text-slate-100">Norton University</h3>
+          <p class="text-sm font-bold">Year 3 Student</p>
+          <p class="text-gray-300 text-sm mt-1">Software Development</p>
+        </div>
+        <span class="px-3 py-1.5 rounded-full bg-slate-700 text-white text-xs">Present</span>
+      </div>
+
+      <div class="p-5 rounded-xl bg-slate-900 flex justify-between items-start mt-3">
+        <div>
+          <h3 class="text-lg font-bold">Hun Sen Khsach Kandal High School</h3>
+          <p class="text-gray-300 text-sm mt-1">Completed Grade 12 in Science</p>
+        </div>
+        <span class="px-3 py-1.5 rounded-full bg-slate-700 text-white text-xs">2024</span>
+      </div>
+      
+      <div class="p-5 rounded-xl bg-slate-900 flex justify-between items-start mt-3">
+        <div>
+          <h3 class="text-lg font-bold">Preah Sihanouk Reach Secondary School</h3>
+        </div>
+        <span class="px-3 py-1.5 rounded-full bg-slate-700 text-white text-xs">2020</span>
+      </div>
+
+      <div class="p-5 rounded-xl bg-slate-900 flex justify-between items-start mt-3">
+        <div>
+          <h3 class="text-lg font-bold">Bun Rany Hun Sen Prek Tameak Primary School</h3>
+        </div>
+        <span class="px-3 py-1.5 rounded-full bg-slate-700 text-white text-xs">2017</span>
+      </div>
+    </div>
+
+    <!-- ===== ផ្នែកខាងស្ដាំ៖ CERTIFICATE ===== -->
+    <div class="md:pl-10">
+      <h2 class="text-2xl font-bold text-white mb-2 underline">Certificate</h2>
+      <!-- Certificate Card -->
+      <div class="p-5 rounded-xl bg-slate-900 flex justify-between items-start mt-3">
+        <div>
+          <h3 class="text-lg font-bold">Web Frontend Development</h3>
+          <p class="text-sm font-bold">ETEC Center</p>
+          <!-- <p class="text-slate-400 text-sm mt-1">Frontend Development, React JS, & Modern Web Technologies.</p> -->
+        </div>
+        <span class="px-3 py-1.5 rounded-full bg-slate-700 text-white text-xs">2025</span>
+      </div>
+     <div class="p-5 rounded-xl bg-slate-900 flex justify-between items-start mt-3">
+        <div>
+          <h3 class="text-lg font-bold">Web Backend Development</h3>
+          <p class="text-sm font-bold">ETEC Center</p>
+          <!-- <p class="text-slate-400 text-sm mt-1">Frontend Development, React JS, & Modern Web Technologies.</p> -->
+        </div>
+        <span class="px-3 py-1.5 rounded-full bg-slate-700 text-white text-xs">2025</span>
+      </div>
+      
+    </div>
+
+  </div>
+</section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 px-6 max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-5">
+      <h2 class="text-3xl font-bold text-white">Get In Touch</h2>
+    </div>
+    <!-- <form class="max-w-xl mx-auto space-y-4" onsubmit="event.preventDefault(); alert('Message sent successfully!');"> -->
+      <form  action="https://formspree.io/f/mnpqnrbp" method="POST" class="max-w-xl mx-auto space-y-4">
+      <div>
+        <label class="block uppercase tracking-wider mb-2">Name</label>
+        <input type="text" name="name" placeholder="Your Name" required class="w-full px-4 py-3 rounded-lg bg-slate-900 border border-slate-800 text-slate-100 focus:outline-none focus:border-cyan-400" />
+      </div>
+      <div>
+        <label class="block uppercase tracking-wider mb-2">Email</label>
+        <input type="email" name="email" placeholder="your.email@example.com" required class="w-full px-4 py-3 rounded-lg bg-slate-900 border border-slate-800 text-slate-100 focus:outline-none focus:border-cyan-400" />
+      </div>
+      <div>
+        <label class="block uppercase tracking-wider mb-2">Message</label>
+        <textarea name="message" rows="2" placeholder="Your message..." required class="w-full px-4 py-3 rounded-lg bg-slate-900 border border-slate-800 text-slate-100 focus:outline-none focus:border-cyan-400"></textarea>
+      </div>
+      <button type="submit" class="w-full py-3 text-sm font-semibold text-slate-950 bg-cyan-500 hover:bg-cyan-300 rounded-lg shadow-lg shadow-cyan-500/20 transition-all">Send Message</button>
+
+      <div class="text-center">
+      <div class="relative flex py-1 items-center">
+        <div class="flex-grow border-t border-slate-800"></div>
+        <span class="flex-shrink mx-4">OR</span>
+        <div class="flex-grow border-t border-slate-800"></div>
+      </div>
+      
+      <a href="https://t.me/Hon_Ratanaksambo" target="_blank" rel="noopener noreferrer" class="w-full mt-2 inline-flex items-center justify-center gap-2 py-2.5 px-4 bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm rounded-lg">
+        <i class="fa-brands fa-telegram text-lg"></i>Telegram
+      </a>
+    </div>
+
+    </form>
+  </section>
+  
+
+  <footer class="bg-slate-900/50 border-t border-slate-900 py-8 px-6 text-center text-xs text-slate-500">
+    <p>&copy; 2026 Hon Ratanaksambo. All rights reserved.</p>
+  </footer>
+</body>
+<script src="./index.js"></script>
+</html>
+
